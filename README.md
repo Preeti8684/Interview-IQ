@@ -12,7 +12,7 @@ The platform also integrates Razorpay for secure online payment functionality.
 The home page provides an overview of InterviewIQ and allows users to start their interview preparation journey.
 
 ### 2. AI Interview Analysis
-![AI Interview Analysis](images/picture2.png)
+![AI Interview Analysis](https://github.com/Preeti8684/Interview-IQ/blob/main/images/Picture2.png)
 
 This section uses Google Gemini AI to analyze the user's responses and provide intelligent feedback and personalized insights.
 
