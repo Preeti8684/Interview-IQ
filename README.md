@@ -16,13 +16,13 @@ The home page provides an overview of InterviewIQ and allows users to start thei
 
 This section uses Google Gemini AI to analyze the user's responses and provide intelligent feedback and personalized insights.
 
-### 3. Resume Analysis
+### 3. Question Generation
 ![Resume Analysis](https://github.com/Preeti8684/Interview-IQ/blob/main/images/Picture3.png)
 
 Users can upload their resume and receive AI-powered analysis and suggestions for improving their resume.
 
-### 4. Payment Integration
-![Razorpay Payment](images/picture4.png)
+### 4. Report Analysis
+![Razorpay Payment](https://github.com/Preeti8684/Interview-IQ/blob/main/images/Picture4.png)
 
 Razorpay is integrated into the platform to provide secure online payment functionality.
 
