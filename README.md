@@ -7,7 +7,7 @@ The platform also integrates Razorpay for secure online payment functionality.
 ## 📸 Project Screenshots
 
 ### 1. Home Page
-![InterviewIQ Home Page](images/picture1.png)
+![InterviewIQ Home Page](https://github.com/Preeti8684/Interview-IQ/blob/main/images/Picture1.png)
 
 The home page provides an overview of InterviewIQ and allows users to start their interview preparation journey.
 
